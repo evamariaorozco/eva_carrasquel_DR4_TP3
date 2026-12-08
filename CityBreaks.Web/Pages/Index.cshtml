@@ -1,0 +1,18 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<h1>Cidades</h1>
+<table class="table">
+    <tr><th>Cidade</th><th>País</th><th>Propriedades</th></tr>
+    @foreach (var city in Model.Cities)
+    {
+        <tr>
+            <td>@city.Name</td>
+            <td>@city.Country.CountryName</td>
+            <td>@city.Properties.Count</td>
+        </tr>
+    }
+</table>
